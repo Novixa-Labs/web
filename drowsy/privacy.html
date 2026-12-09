@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — Drowsy: Try Not to Yawn</title>
-  <meta name="description" content="Privacy Policy for Drowsy by Novixa-Labs. On-device camera, ads, consent, billing, and Firebase disclosures." />
+  <title>Privacy Policy — Sleep Sounds &amp; White Noise</title>
+  <meta name="description" content="Privacy Policy for Sleep Sounds &amp; White Noise (formerly Drowsy) by Novixa-Labs. On-device sleep sounds, background playback, camera, ads, consent, billing, and Firebase disclosures." />
   <link rel="canonical" href="https://novixa-labs.vercel.app/drowsy/privacy.html" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Privacy Policy — Drowsy: Try Not to Yawn" />
+  <meta property="og:title" content="Privacy Policy — Sleep Sounds &amp; White Noise" />
   <meta property="og:url" content="https://novixa-labs.vercel.app/drowsy/privacy.html" />
   <meta property="og:site_name" content="Novixa-Labs" />
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
@@ -29,45 +29,68 @@
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="subtitle">Drowsy: Try Not to Yawn</p>
-<p class="meta"><strong>Last updated:</strong> November 13, 2026</p>
+<p class="subtitle">Sleep Sounds &amp; White Noise</p>
+<p class="meta"><strong>Last updated:</strong> December 9, 2026</p>
 
 <p>
-  <strong>Novixa-Labs</strong> operates the mobile application <strong>Drowsy</strong>
-  (package name: <strong>com.novixalabs.drowsy</strong>). This policy explains what the app accesses, how it is used, and your choices.
+  <strong>Novixa-Labs</strong> operates the mobile application <strong>Sleep Sounds &amp; White Noise</strong>
+  (formerly <strong>Drowsy</strong>; package name: <strong>com.novixalabs.drowsy</strong>). This policy explains what the app accesses, how it is used, and your choices.
 </p>
 
 <h2>1. Summary</h2>
 <ul>
   <li>No account is required. We do not sell your personal information.</li>
-  <li>Sleep diary, game stats, and preferences stay on your device.</li>
-  <li>Camera frames during the yawn challenge are processed on-device and are never uploaded.</li>
-  <li>The free version may show ads (banner, interstitial after a successful challenge, optional rewarded video). You can watch a video to unlock premium content for 24 hours, or buy a one-time <strong>Pro</strong> purchase to remove ads and unlock premium levels, sounds, and reels permanently.</li>
+  <li>Favorites, sleep diary, game stats, preferences, and generated sound files stay on your device.</li>
+  <li>Sleep sounds are generated and played on the device. A sound you start can keep playing with the screen off or while the app is in the background. No audio or personal data leaves the device because of that playback.</li>
+  <li>Camera frames during the yawn challenge are processed on-device and are never uploaded. The microphone is used only while you record a reel.</li>
+  <li>The free version may show ads (banner, an interstitial only after a game level, and an optional rewarded video). A rewarded video that unlocks premium content for 24 hours is opt-in. A one-time <strong>Pro</strong> purchase removes ads and unlocks premium levels, sounds, and reels permanently.</li>
   <li>Where required, we show a Google UMP consent form before personalized ads.</li>
 </ul>
 
 <h2>2. What the App Does</h2>
+<p>Sleep Sounds &amp; White Noise is a sleep-sounds app first. The yawn challenge and reels are secondary.</p>
 <ul>
-  <li>A camera challenge with on-device face detection</li>
-  <li>Yawn reels and optional local reel recording</li>
-  <li>Ambient sleep sounds and wind-down sessions</li>
+  <li>White, pink, and brown noise, plus nature and ambient sounds, generated on the device</li>
+  <li>Mixing two sounds, saved favorites, and sound categories</li>
+  <li>A sleep timer with fade-out, and Wind Down</li>
   <li>A local sleep diary and optional bedtime reminders</li>
+  <li>A camera yawn challenge and yawn reels</li>
   <li>Optional advertising and a one-time Pro purchase</li>
 </ul>
 
 <h2>3. Information Stored on Your Device</h2>
 <ul>
+  <li>Favorites, the last played sound and its mix partner, and the remembered sleep-timer and Wind Down lengths</li>
+  <li>Generated sound files in the app cache, including mixed sounds</li>
   <li>Sleep diary entries, game statistics, player display name, and preferences</li>
-  <li>Downloaded reel/sound cache and user-created reels you save</li>
+  <li>Downloaded reel cache and user-created reels you save</li>
   <li>Bedtime reminder schedule</li>
   <li>Pro / rewarded-unlock status</li>
 </ul>
+<p>Mixing combines two sounds on the device into one cached audio file. Nothing is uploaded.</p>
 <p>This data stays on your device unless you clear app data, uninstall, or share content yourself.</p>
 
 <h2>4. Camera &amp; Microphone</h2>
-<p>The yawn challenge and reel recording use the camera (and microphone only while you record a reel). Processing is on-device. We do not upload camera video to our servers.</p>
+<p>The camera is used only for the yawn challenge and reel recording. The microphone is used only while you record a reel. Processing is on-device. We do not upload camera video or microphone audio to our servers.</p>
 
-<h2>5. Network Use</h2>
+<h2>5. Background Playback</h2>
+<p>A sound you start can keep playing with the screen off or while the app is in the background, through an Android media-playback foreground service (<strong>FOREGROUND_SERVICE</strong> and <strong>FOREGROUND_SERVICE_MEDIA_PLAYBACK</strong>). No data leaves the device because of this.</p>
+<p>While a sound plays, an ongoing local media playback notification shows the sound name with play, pause, and stop controls.</p>
+
+<h2>6. Permissions</h2>
+<p>The app declares or may request these Android permissions:</p>
+<ul>
+  <li><strong>CAMERA</strong> — yawn challenge and reel recording</li>
+  <li><strong>RECORD_AUDIO</strong> — microphone only while you record a reel</li>
+  <li><strong>POST_NOTIFICATIONS</strong> — bedtime reminders, idle reminders, and the playback notification</li>
+  <li><strong>SCHEDULE_EXACT_ALARM</strong> — bedtime reminders</li>
+  <li><strong>VIBRATE</strong> and <strong>WAKE_LOCK</strong> — notification and playback behavior on the device</li>
+  <li><strong>AD_ID</strong> — advertising measurement when ads are shown</li>
+  <li><strong>BILLING</strong> — the one-time Pro purchase through Google Play</li>
+  <li><strong>FOREGROUND_SERVICE</strong> and <strong>FOREGROUND_SERVICE_MEDIA_PLAYBACK</strong> — keep a sound you started playing in the background</li>
+</ul>
+
+<h2>7. Network Use</h2>
 <p>The app may use the internet to:</p>
 <ul>
   <li>Download public content catalogs and media (GitHub / jsDelivr)</li>
@@ -77,8 +100,9 @@
   <li>Send anonymous analytics and crash reports (Firebase Analytics and Crashlytics)</li>
   <li>Open the Play Store listing or our website when you choose those actions</li>
 </ul>
+<p>Sleep sounds and mixes are created on the device and are not uploaded.</p>
 
-<h2>6. Advertising, Consent &amp; Advertising ID</h2>
+<h2>8. Advertising, Consent &amp; Advertising ID</h2>
 <p>
   If you have not purchased Pro, the app may display advertisements through <strong>Google AdMob</strong>.
   AdMob mediation/open bidding may use <strong>Unity Ads</strong> and <strong>Liftoff Monetize (Vungle)</strong>.
@@ -86,6 +110,7 @@
   InMobi is not included in the app.
   Native ads are not shown in this app.
 </p>
+<p>An interstitial is shown only after a game level. A rewarded video that unlocks premium content for 24 hours is opt-in.</p>
 <p>These services may process advertising ID, IP address, device type, OS version, ad interaction data, and approximate location derived from IP.</p>
 <p>Where required, we use <strong>Google User Messaging Platform (UMP)</strong>. You can also limit ad personalization in Android Settings → Google → Ads, or purchase Pro to stop ads in the app.</p>
 <p>
@@ -94,55 +119,60 @@
   <a href="https://liftoff.io/privacy-policy/">Liftoff privacy policy</a>.
 </p>
 
-<h2>7. In-App Purchases</h2>
+<h2>9. In-App Purchases</h2>
 <p>
   We offer a one-time in-app product (<strong>Pro</strong>, product ID <strong>drowsy_pro</strong>) processed by
   <strong>Google Play Billing</strong>. Google processes payment; we do not store your card or bank details.
   Use restore purchases if you reinstall on the same Google account.
 </p>
 
-<h2>8. Analytics &amp; Crash Reporting</h2>
+<h2>10. Analytics &amp; Crash Reporting</h2>
 <p>
-  Drowsy uses <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> for anonymous events and crash stacks.
-  These services do not receive your camera feed or diary notes.
+  Sleep Sounds &amp; White Noise uses <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> for anonymous events and crash stacks.
+  These services do not receive your camera feed, diary notes, personal data, or audio content.
+</p>
+<p>
+  Product events cover sound play, mix, favorite, and sleep timer start and finish, plus a one-time event after a sound has played for 60 seconds.
+  Those events do not include personal data or audio content.
 </p>
 
-<h2>9. Notifications</h2>
-<p>If you enable bedtime reminders, the app schedules local notifications on your device. We may also schedule an optional idle reminder to return to the app. Notification content is not sent to our servers.</p>
+<h2>11. Notifications</h2>
+<p>If you enable bedtime reminders, the app schedules local notifications on your device. We may also schedule an optional idle reminder to return to the app. Notification content is not sent to our servers. The media playback notification in section 5 is separate and stays on the device.</p>
 
-<h2>10. Information We Do Not Collect</h2>
+<h2>12. Information We Do Not Collect</h2>
 <ul>
   <li>Name, email, or phone for an account (unless you email us for support)</li>
   <li>Precise GPS location</li>
   <li>Contacts, SMS, call logs, or calendar</li>
+  <li>Audio from sleep sounds, mixes, or the microphone, other than processing a reel recording on your device</li>
 </ul>
 
-<h2>11. Children&apos;s Privacy</h2>
-<p>Drowsy is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+<h2>13. Children&apos;s Privacy</h2>
+<p>Sleep Sounds &amp; White Noise is not directed at children under 13. We do not knowingly collect personal information from children.</p>
 
-<h2>12. Data Retention and Deletion</h2>
+<h2>14. Data Retention and Deletion</h2>
 <ul>
   <li>Local data remains until you clear app data or uninstall.</li>
   <li>Support emails are kept only as long as needed to respond.</li>
   <li>Ad and billing providers retain data according to their policies.</li>
 </ul>
-<p><strong>To remove all app data:</strong> Android Settings → Apps → Drowsy → Storage → Clear data, or uninstall the app.</p>
+<p><strong>To remove all app data:</strong> Android Settings → Apps → Sleep Sounds → Storage → Clear data, or uninstall the app.</p>
 
-<h2>13. Not a Medical Device</h2>
-<p>Drowsy is a relaxation and entertainment app, not a medical device. It does not diagnose, treat, cure, or prevent any medical condition. It is not a substitute for professional medical advice, diagnosis, or treatment. Consult a healthcare professional for questions about a medical condition. Do not use the app while driving or operating machinery. Camera images are processed live on your device during the yawn challenge and are not recorded or uploaded.</p>
+<h2>15. Not a Medical Device</h2>
+<p>Sleep Sounds &amp; White Noise is a relaxation and entertainment app, not a medical device. It does not diagnose, treat, cure, or prevent any medical condition. It is not a substitute for professional medical advice, diagnosis, or treatment. Consult a healthcare professional for questions about a medical condition. Do not use the app while driving or operating machinery. Camera images are processed live on your device during the yawn challenge and are not recorded or uploaded.</p>
 
-<h2>14. Changes</h2>
+<h2>16. Changes</h2>
 <p>We may update this policy and will change the &quot;Last updated&quot; date. Continued use after changes means you accept the updated policy.</p>
 
-<h2>15. Contact</h2>
+<h2>17. Contact</h2>
 <div class="contact-box">
   <p><strong>Developer / Store:</strong> Novixa-Labs</p>
-  <p><strong>App:</strong> Drowsy</p>
+  <p><strong>App:</strong> Sleep Sounds &amp; White Noise</p>
   <p><strong>Package:</strong> com.novixalabs.drowsy</p>
   <p><strong>Website:</strong> <a href="https://novixa-labs.vercel.app">https://novixa-labs.vercel.app</a></p>
   <p><strong>Email:</strong> <a href="mailto:bibi85259@gmail.com">bibi85259@gmail.com</a></p>
 </div>
-<p>For privacy questions, email <strong>bibi85259@gmail.com</strong> with the subject <strong>&quot;Novixa-Labs — Privacy — Drowsy: Try Not to Yawn&quot;</strong>.</p>
+<p>For privacy questions, email <strong>bibi85259@gmail.com</strong> with the subject <strong>&quot;Novixa-Labs — Privacy — Sleep Sounds &amp; White Noise&quot;</strong>.</p>
 </main>
 </body>
 </html>
